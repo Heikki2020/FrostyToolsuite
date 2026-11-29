@@ -2,15 +2,11 @@
 
 This plugin adds the new bundle editor with a batch editing feature to [Frosty Editor 1.0.6.3](https://github.com/CadeEvs/FrostyToolsuite), backported from Frosty Editor 1.0.7 with the help of AI.
 
-Thanks to J-Lyt for making the plugin after I requested it, and HarGabt for merging the plugin to his fork so I could test it in `Dragon Age: Inquisition` and `Mass Effect: Andromeda`.
+Thanks to J-Lyt for making the plugin after I requested it, and HarGabt for merging the plugin into his fork so I could test it in `Dragon Age: Inquisition` and `Mass Effect: Andromeda`.
 
 The plugin was compiled by GitHub Actions. I have reviewed its codes myself and tested it on my own PC.
 
----
-
-**Note**
-
-Regarding the original `BundleEditorPlugin.dll` of Frosty Editor 1.0.6.3, you could either replace it with this one, or rename it as a backup copy.
+As to the original `BundleEditorPlugin.dll` of Frosty Editor 1.0.6.3, you could either replace it with this one, or rename it as a backup copy.
 
 ---
 
@@ -23,8 +19,6 @@ https://github.com/J-Lyt/FrostyToolsuite/commit/a1ef64ac34d23dfa078f774a42eb1d8e
 * HarGabt
 
 https://github.com/HarGabt/FrostyToolsuite/commit/521f81d83ddc17496fbbd68537558e3e4e1b3e4d
-
-
 
 ---
 

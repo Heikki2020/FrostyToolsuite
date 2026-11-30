@@ -1,4 +1,4 @@
-# Frosty New Bundle Editor (Batch Editing) Plugin
+# Frosty New Bundle Editor (Batch Editing) Plugin 1.0.6.3
 
 This plugin adds the new bundle editor with a batch editing feature to [Frosty Editor 1.0.6.3](https://github.com/CadeEvs/FrostyToolsuite), backported from Frosty Editor 1.0.7 with the help of AI.
 

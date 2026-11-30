@@ -10,7 +10,7 @@ As to the original `BundleEditorPlugin.dll` of Frosty Editor 1.0.6.3, you could 
 
 ---
 
-**Source**
+**Source/Credits**
 
 * J-Lyt
 
